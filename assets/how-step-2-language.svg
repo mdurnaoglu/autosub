@@ -1,0 +1,18 @@
+<svg width="820" height="240" viewBox="0 0 820 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="40" y1="20" x2="780" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1657A8"/>
+      <stop offset="1" stop-color="#85C756"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="240" rx="14" fill="url(#g2)"/>
+  <rect x="86" y="54" width="648" height="132" rx="16" fill="#FFFFFF" fill-opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.36"/>
+  <rect x="136" y="98" width="108" height="44" rx="22" fill="#173861"/>
+  <text x="177" y="127" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">TR</text>
+  <rect x="258" y="98" width="108" height="44" rx="22" fill="#0A74FB"/>
+  <text x="299" y="127" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">EN</text>
+  <rect x="380" y="98" width="108" height="44" rx="22" fill="#173861"/>
+  <text x="421" y="127" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">RU</text>
+  <rect x="502" y="98" width="108" height="44" rx="22" fill="#173861"/>
+  <text x="543" y="127" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">DE</text>
+</svg>

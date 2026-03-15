@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title id="page-title">AutoSub - AI Subtitle Media Player for Movies and Videos</title>
+    <meta
+      id="meta-description"
+      name="description"
+      content="AutoSub is an AI-powered media player that generates instant subtitles in your chosen language for movies and videos. Download for Mac and Windows."
+    />
+    <meta
+      id="meta-keywords"
+      name="keywords"
+      content="automatic subtitles, AI subtitles, subtitle generator, movie subtitles, video subtitles, media player, Mac subtitles, Windows subtitles"
+    />
+    <meta name="author" content="AutoSub" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <meta property="og:type" content="website" />
+    <meta id="og-title" property="og:title" content="AutoSub - AI Subtitle Media Player" />
+    <meta
+      id="og-description"
+      property="og:description"
+      content="Upload your movie, choose a language, and get subtitles in seconds. Available for Mac and Windows."
+    />
+    <meta property="og:image" content="https://autosub.app/og-image.jpg" />
+    <meta property="og:url" content="https://autosub.app" />
+    <meta property="og:site_name" content="AutoSub" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta id="twitter-title" name="twitter:title" content="AutoSub - AI Subtitle Media Player" />
+    <meta
+      id="twitter-description"
+      name="twitter:description"
+      content="Generate instant subtitles for your movies and videos in your chosen language."
+    />
+    <meta name="twitter:image" content="https://autosub.app/og-image.jpg" />
+
+    <link rel="canonical" href="https://autosub.app" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "AutoSub",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "macOS, Windows",
+            "description": "AI-powered media player that adds automatic subtitles to movies and videos in the selected language.",
+            "url": "https://autosub.app",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Single Movie",
+                "price": "3",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock"
+              },
+              {
+                "@type": "Offer",
+                "name": "Monthly Unlimited",
+                "price": "12",
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock"
+              }
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to add automatic subtitles with AutoSub",
+            "description": "Upload your video, choose a language, generate synchronized subtitles, and export in minutes.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Upload your video",
+                "text": "Drag and drop your movie or video file into AutoSub."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Choose your target language",
+                "text": "Select the subtitle language and confirm source audio language."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Start AI synchronization",
+                "text": "AutoSub analyzes speech and syncs subtitles with timestamps."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Fine-tune while watching",
+                "text": "Adjust subtitle size, delay, and line formatting during playback."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Save or export",
+                "text": "Export subtitles in SRT or VTT format for reuse."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which platforms does AutoSub support?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AutoSub runs natively on macOS and Windows."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I choose subtitle language?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "After uploading your video, select one of the supported languages to generate subtitles instantly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What pricing options are available?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AutoSub offers a single movie plan and a monthly unlimited plan."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="ambient-gradient" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container">
+        <div class="nav-wrap">
+          <a href="#top" class="brand" aria-label="AutoSub homepage" data-i18n-aria-label="a11y.brandHome">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span class="brand-name">AutoSub</span>
+          </a>
+          <nav class="main-nav" aria-label="Main navigation" data-i18n-aria-label="a11y.mainNav">
+            <ul class="nav-links">
+              <li><a href="#features" data-i18n="nav.product">Product</a></li>
+              <li><a href="#stories" data-i18n="nav.useCases">Use Cases</a></li>
+              <li><a href="#how-it-works" data-i18n="nav.how">How It Works</a></li>
+              <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+              <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+            </ul>
+          </nav>
+          <div class="nav-controls">
+            <label for="lang-switcher" class="lang-label" data-i18n="nav.language">Language</label>
+            <select id="lang-switcher" class="lang-switch" aria-label="Language selector" data-i18n-aria-label="a11y.languageSelector">
+              <option value="en">English</option>
+              <option value="tr">Türkçe</option>
+              <option value="ru">Русский</option>
+              <option value="de">Deutsch</option>
+              <option value="es">Español</option>
+            </select>
+            <a class="nav-download" href="#" aria-label="Download AutoSub" data-i18n="nav.download" data-i18n-aria-label="a11y.download">Download</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">AI Subtitle Engine</p>
+          <h1 class="reveal delay-1" data-i18n="hero.title">Upload Your Movie. Choose a Language. Watch with Instant Subtitles.</h1>
+          <p class="hero-copy reveal delay-2" data-i18n="hero.copy">
+            AutoSub analyzes your movie or video inside a native media player and generates highly accurate subtitles in
+            your selected language. From install to first subtitle, the full workflow takes only minutes.
+          </p>
+
+          <div class="download-row reveal delay-3" role="group" aria-label="Download options" data-i18n-aria-label="a11y.downloadOptions">
+            <a class="btn btn-primary btn-mac platform-btn" href="#" aria-label="Download for Mac" data-i18n="hero.downloadMac" data-i18n-aria-label="a11y.downloadMac">Download for Mac</a>
+            <a class="btn btn-secondary btn-windows platform-btn" href="#" aria-label="Download for Windows" data-i18n="hero.downloadWin" data-i18n-aria-label="a11y.downloadWindows">Download for Windows</a>
+          </div>
+
+          <div class="hero-panel reveal delay-4" aria-label="Product preview area" data-i18n-aria-label="a11y.previewArea">
+            <div class="panel-left">
+              <p class="panel-kicker" data-i18n="hero.nowPlaying">Now Playing</p>
+              <h2 data-i18n="hero.movie">Interstellar (2014)</h2>
+              <p class="panel-text" data-i18n="hero.language">Language: Turkish</p>
+            </div>
+            <div class="panel-right" aria-hidden="true">
+              <span class="wave wave-a"></span>
+              <span class="wave wave-b"></span>
+              <span class="wave wave-c"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features container">
+        <article class="feature-card reveal">
+          <h3 data-i18n="features.speed.title">Native Desktop Speed</h3>
+          <p data-i18n="features.speed.copy">Smooth playback, low latency, and stable subtitle processing on both Mac and Windows.</p>
+        </article>
+        <article class="feature-card reveal delay-1">
+          <h3 data-i18n="features.languages.title">Multi-Language Support</h3>
+          <p data-i18n="features.languages.copy">Generate subtitles across languages to make every movie easier to watch together.</p>
+        </article>
+        <article class="feature-card reveal delay-2">
+          <h3 data-i18n="features.workflow.title">One-Click Workflow</h3>
+          <p data-i18n="features.workflow.copy">Upload video, choose language, and apply subtitles without complex settings.</p>
+        </article>
+      </section>
+
+      <section id="stories" class="stories-section">
+        <div class="container">
+          <p class="eyebrow reveal" data-i18n="stories.eyebrow">Real-Life Subtitle Use Cases</p>
+          <h2 class="section-title reveal delay-1" data-i18n="stories.title">Watch Together Even If You Speak Different Languages</h2>
+          <p class="section-copy reveal delay-2" data-i18n="stories.copy">
+            AutoSub helps couples and friends enjoy the same movie without pausing for translation. Each person can
+            follow in a familiar language while keeping the same story flow.
+          </p>
+
+          <div class="story-layout">
+            <article class="story-split reveal delay-1">
+              <div class="story-copy">
+                <h3 data-i18n="stories.blockTitle">No More Language Friction in Relationships</h3>
+                <p data-i18n="stories.blockCopy">
+                  AutoSub helps an Asian man and a Russian woman watch the same movie with synchronized subtitles in
+                  their preferred language. Upload once, pick your output language, and watch together without breaks.
+                </p>
+                <ul class="story-list">
+                  <li data-i18n="stories.b1">One movie stream, two language-friendly experiences</li>
+                  <li data-i18n="stories.b2">No manual subtitle search before movie night</li>
+                  <li data-i18n="stories.b3">Continuous viewing for international couples</li>
+                </ul>
+              </div>
+              <figure class="story-image reveal delay-2">
+                <img
+                  src="assets/story-couple-photo.jpg"
+                  alt="An Asian man and a Russian woman watching the same movie with subtitle support"
+                  data-i18n-alt="stories.imageAlt"
+                  loading="lazy"
+                  width="1600"
+                  height="1067"
+                />
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="how-section">
+        <div class="container">
+          <p class="eyebrow reveal" data-i18n="how.eyebrow">How It Works</p>
+          <h2 class="section-title reveal delay-1" data-i18n="how.title">AutoSub Works in 5 Steps</h2>
+          <p class="section-copy reveal delay-2" data-i18n="how.copy">
+            Inspired by clear process flows, this section shows everything on one screen: upload your video, choose a
+            language, run AI sync, and watch with instant subtitles.
+          </p>
+
+          <div class="how-grid">
+            <article class="how-visual reveal delay-1" aria-label="AutoSub workflow preview" data-i18n-aria-label="a11y.workflowPreview">
+              <div class="how-canvas">
+                <div class="how-window">
+                  <p class="how-window-title" id="how-preview-title">Upload your video</p>
+                  <p class="how-window-meta" id="how-preview-meta">Drag and drop your movie or video into the AutoSub player.</p>
+                  <div class="how-preview-media-wrap">
+                    <img
+                      id="how-step-image"
+                      class="how-preview-media"
+                      src="assets/how-step-1-upload.svg"
+                      alt=""
+                      loading="lazy"
+                      width="820"
+                      height="240"
+                    />
+                  </div>
+                  <div class="how-progress" aria-hidden="true"><span></span></div>
+                </div>
+                <span class="how-tag tag-a" id="how-tag-step">1</span>
+                <span class="how-tag tag-b" id="how-tag-status">Active</span>
+                <span class="how-tag tag-c" id="how-tag-output">1 / 5</span>
+              </div>
+            </article>
+
+            <ol class="how-steps reveal delay-2">
+              <li class="how-step step-active" data-step="0">
+                <span class="step-number">1</span>
+                <div>
+                  <h3 data-i18n="how.s1t">Upload your video</h3>
+                  <p data-i18n="how.s1c">Drag and drop your movie or video into the AutoSub player.</p>
+                </div>
+              </li>
+              <li class="how-step" data-step="1">
+                <span class="step-number">2</span>
+                <div>
+                  <h3 data-i18n="how.s2t">Choose subtitle language</h3>
+                  <p data-i18n="how.s2c">Select source audio and target subtitle language to start processing.</p>
+                </div>
+              </li>
+              <li class="how-step" data-step="2">
+                <span class="step-number">3</span>
+                <div>
+                  <h3 data-i18n="how.s3t">Run AI sync</h3>
+                  <p data-i18n="how.s3c">The model detects speech, aligns timestamps, and creates natural subtitle lines.</p>
+                </div>
+              </li>
+              <li class="how-step" data-step="3">
+                <span class="step-number">4</span>
+                <div>
+                  <h3 data-i18n="how.s4t">Use subtitles while watching</h3>
+                  <p data-i18n="how.s4c">Adjust subtitle size, style, and delay instantly during playback.</p>
+                </div>
+              </li>
+              <li class="how-step" data-step="4">
+                <span class="step-number">5</span>
+                <div>
+                  <h3 data-i18n="how.s5t">Save or export</h3>
+                  <p data-i18n="how.s5c">Export subtitles as SRT/VTT or save for your next watch session.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing-section">
+        <div class="container">
+          <p class="eyebrow reveal" data-i18n="pricing.eyebrow">Sales & Pricing</p>
+          <h2 class="section-title reveal delay-1" data-i18n="pricing.title">Flexible Plans for Everyone</h2>
+          <p class="section-copy reveal delay-2" data-i18n="pricing.copy">
+            Pay for one movie when needed, or switch to monthly unlimited for frequent use. Both plans use the same
+            subtitle engine and quality.
+          </p>
+
+          <div class="pricing-grid">
+            <article class="price-card reveal delay-1">
+              <p class="plan-name" data-i18n="pricing.single.name">Single Movie</p>
+              <p class="price" data-i18n-html="pricing.single.price"><span>$3</span> / movie</p>
+              <ul>
+                <li data-i18n="pricing.single.b1">Subtitle generation for 1 video</li>
+                <li data-i18n="pricing.single.b2">Multiple language options</li>
+                <li data-i18n="pricing.single.b3">Standard processing speed</li>
+              </ul>
+              <a href="#" class="btn btn-secondary" data-i18n="pricing.single.cta">Buy Single Movie</a>
+            </article>
+
+            <article class="price-card featured reveal delay-2">
+              <p class="plan-name" data-i18n="pricing.unlimited.name">Monthly Unlimited</p>
+              <p class="price" data-i18n-html="pricing.unlimited.price"><span>$12</span> / month</p>
+              <ul>
+                <li data-i18n="pricing.unlimited.b1">Unlimited video processing</li>
+                <li data-i18n="pricing.unlimited.b2">Priority subtitle generation</li>
+                <li data-i18n="pricing.unlimited.b3">Early access to new language updates</li>
+              </ul>
+              <a href="#" class="btn btn-primary" data-i18n="pricing.unlimited.cta">Get Monthly Plan</a>
+            </article>
+          </div>
+
+          <div class="download-row sales-download reveal delay-3" role="group" aria-label="Sales section download options" data-i18n-aria-label="a11y.salesDownloads">
+            <a class="btn btn-primary btn-mac platform-btn" href="#" aria-label="Download for Mac" data-i18n="hero.downloadMac" data-i18n-aria-label="a11y.downloadMac">Download for Mac</a>
+            <a class="btn btn-secondary btn-windows platform-btn" href="#" aria-label="Download for Windows" data-i18n="hero.downloadWin" data-i18n-aria-label="a11y.downloadWindows">Download for Windows</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq container">
+        <h2 class="section-title reveal" data-i18n="faq.title">Frequently Asked Questions</h2>
+        <details class="faq-item reveal delay-1">
+          <summary data-i18n="faq.q1">Can AutoSub work offline?</summary>
+          <p data-i18n="faq.a1">Core player functions work offline; internet is recommended for subtitle generation.</p>
+        </details>
+        <details class="faq-item reveal delay-2">
+          <summary data-i18n="faq.q2">Can I export generated subtitles?</summary>
+          <p data-i18n="faq.a2">Yes, you can export subtitles in common formats and use them on other platforms.</p>
+        </details>
+        <details class="faq-item reveal delay-3">
+          <summary data-i18n="faq.q3">Do you offer team licenses?</summary>
+          <p data-i18n="faq.a3">Yes, we provide custom licensing and pricing support for teams.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-shell">
+          <div class="footer-top">
+            <div class="footer-brand-block">
+              <a href="#top" class="footer-brand" aria-label="AutoSub homepage" data-i18n-aria-label="a11y.brandHome">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="footer-brand-name">AutoSub</span>
+              </a>
+              <p class="footer-tagline" data-i18n="footer.tagline">AI subtitle desktop app for multilingual movie nights.</p>
+              <div class="footer-downloads" role="group" aria-label="Download options" data-i18n-aria-label="a11y.downloadOptions">
+                <a class="btn btn-primary btn-mac platform-btn" href="#" aria-label="Download for Mac" data-i18n="hero.downloadMac" data-i18n-aria-label="a11y.downloadMac">Download for Mac</a>
+                <a class="btn btn-secondary btn-windows platform-btn" href="#" aria-label="Download for Windows" data-i18n="hero.downloadWin" data-i18n-aria-label="a11y.downloadWindows">Download for Windows</a>
+              </div>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+              <a href="#features" data-i18n="nav.product">Product</a>
+              <a href="#stories" data-i18n="nav.useCases">Use Cases</a>
+              <a href="#how-it-works" data-i18n="nav.how">How It Works</a>
+              <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+              <a href="#faq" data-i18n="nav.faq">FAQ</a>
+              <a href="#top" data-i18n="footer.top" data-i18n-aria-label="a11y.backToTop">Back to top</a>
+            </nav>
+          </div>
+
+          <div class="footer-bottom">
+            <p data-i18n="footer.copy">© 2026 AutoSub. All rights reserved.</p>
+            <a class="footer-toplink" href="#top" aria-label="Back to top" data-i18n="footer.top" data-i18n-aria-label="a11y.backToTop">Back to top</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
