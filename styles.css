@@ -343,9 +343,10 @@ body {
 }
 
 .btn-mac::before {
-  background-image: url("assets/icon-apple-flaticon.png");
-  background-size: 92%;
-  filter: brightness(0) invert(1);
+  background-image: none;
+  background-color: #fff;
+  -webkit-mask: url("assets/icon-apple-flaticon.png") center / 92% no-repeat;
+  mask: url("assets/icon-apple-flaticon.png") center / 92% no-repeat;
 }
 
 .btn-windows::before {
